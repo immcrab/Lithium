@@ -1,6 +1,9 @@
-<img src="docs/logo.svg" width="72" alt="">
-
-# Lithium
+<h1>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/lithium-dark.svg">
+    <img src="docs/lithium-light.svg" width="400" alt="Lithium">
+  </picture>
+</h1>
 
 Lightweight Gorilla Tag performance mod for PC (Steam, BepInEx 5). Same idea as Sodium for Minecraft: cut rendering work the game doesn't need.
 

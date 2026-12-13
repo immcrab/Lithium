@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 256" role="img" aria-label="Lithium">
+  <rect x="10" y="10" width="236" height="236" rx="28" fill="#16171A" stroke="#E9EAEC" stroke-width="12"/>
+  <path d="M62 62h30v106h52v28H62zM166 106h30v90h-30z" fill="#E9EAEC"/>
+  <g fill="#E9EAEC">
+    <path d="M296 76h30v30h22v28h-22v34h22v28h-52v-62h-18v-28h18z"/>
+    <path d="M368 62h30v44h22a38 38 0 0 1 38 38v52h-30v-48a14 14 0 0 0-14-14h-16v62h-30z"/>
+    <path d="M484 106h30v90h-30z"/>
+    <path d="M540 106h30v48a14 14 0 0 0 14 14h16v-62h30v90h-52a38 38 0 0 1-38-38z"/>
+    <path d="M650 106h106a38 38 0 0 1 38 38v52h-30v-48a14 14 0 0 0-14-14h-13v62h-30v-62h-27v62h-30z"/>
+  </g>
+  <g fill="#E5405E">
+    <circle cx="181" cy="75" r="18"/>
+    <circle cx="499" cy="75" r="18"/>
+  </g>
+</svg>
