@@ -14,7 +14,7 @@ The big one: without a headset, Gorilla Tag renders the whole world twice and on
 ## Install
 
 1. Install [BepInEx 5](https://github.com/BepInEx/BepInEx/releases) x64 if you don't have it already. BepInEx 6 won't work.
-2. Unzip `Lithium-1.0.0.zip` into your Gorilla Tag folder (the one with `Gorilla Tag.exe`).
+2. Download the zip from the [latest release](https://github.com/immcrab/Lithium/releases/latest) and unzip it into your Gorilla Tag folder (the one with `Gorilla Tag.exe`).
 3. Start the game and press F8.
 
 In VR the menu shows up on your monitor, not in the headset.
