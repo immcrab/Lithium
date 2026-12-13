@@ -1,0 +1,16 @@
+<Project>
+  <PropertyGroup>
+    <Version>1.0.0</Version>
+    <LangVersion>latest</LangVersion>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+    <!-- keeps local paths out of the dll -->
+    <PathMap>$(MSBuildThisFileDirectory)=/</PathMap>
+  </PropertyGroup>
+
+  <!-- override with -p:GameDir="..." or GORILLA_TAG_DIR -->
+  <PropertyGroup>
+    <GameDir Condition="'$(GameDir)' == ''">$(GORILLA_TAG_DIR)</GameDir>
+    <GameDir Condition="'$(GameDir)' == '' And Exists('C:\Program Files (x86)\Steam\steamapps\common\Gorilla Tag\Gorilla Tag.exe')">C:\Program Files (x86)\Steam\steamapps\common\Gorilla Tag</GameDir>
+    <GameDir Condition="'$(GameDir)' == '' And Exists('D:\SteamLibrary\steamapps\common\Gorilla Tag\Gorilla Tag.exe')">D:\SteamLibrary\steamapps\common\Gorilla Tag</GameDir>
+  </PropertyGroup>
+</Project>

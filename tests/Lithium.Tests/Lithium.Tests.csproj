@@ -1,0 +1,11 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net9.0</TargetFramework>
+  </PropertyGroup>
+
+  <!-- Core has no Unity references, so compile it in directly -->
+  <ItemGroup>
+    <Compile Include="..\..\src\Lithium\Core\*.cs" LinkBase="Core" />
+  </ItemGroup>
+</Project>

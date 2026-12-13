@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-label="Lithium">
+  <rect x="10" y="10" width="236" height="236" rx="28" fill="#16171A" stroke="#E9EAEC" stroke-width="12"/>
+  <path d="M62 62h30v106h52v28H62z" fill="#E9EAEC"/>
+  <path d="M166 106h30v90h-30z" fill="#E9EAEC"/>
+  <circle cx="181" cy="75" r="18" fill="#E5405E"/>
+</svg>
